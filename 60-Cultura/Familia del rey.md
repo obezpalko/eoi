@@ -11,6 +11,8 @@ tags:
 
 Información actualizada y contexto cultural sobre la Monarquía en España.
 
+Práctica de descripción física con una foto de familia: [[../30-Vocabulario/Temas/Descripción Física - La familia real|La familia real: descripciones]].
+
 ## Árbol Genealógico Simplificado
 
 ![[Familia del rey/arbol_genealogico.svg]]

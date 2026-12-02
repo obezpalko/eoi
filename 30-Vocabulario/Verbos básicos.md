@@ -78,6 +78,7 @@ tags: [vocabulario, verbos]
 - **decir** - to say, to tell / говорить, сказать
 - **[[Verbos/deletrear|deletrear]]** - spell out letters / произносить по буквам
 - **depilarse** - to depilate / делать депиляцию
+- **desahuciar** - to evict / выселять (за неуплату)
 - **desayunar** - to have breakfast / завтракать
 - **desenredar** - to untangle / распутывать
 - **desordenar** - to mess up / приводить в беспорядок
@@ -164,6 +165,7 @@ tags: [vocabulario, verbos]
 - **mandar** - to send, to command / посылать, командовать
 - **manifestar** - to show, to demonstrate / выражать, демонстрировать
 - **maquillarse** - to put on makeup / краситься
+- **[[Verbos/medir|medir]]** - to measure, to be … tall / измерять, иметь рост
 - **mentir** - to lie / лгать
 - **merendar** - to have a snack / полдничать
 - **meter** - to put in / вставлять, класть внутрь
@@ -192,6 +194,7 @@ tags: [vocabulario, verbos]
 - **pagar** - to pay / платить
 - **parar** - to stop / остановиться
 - **parecer** - to seem / казаться
+- **[[Verbos/parecerse|parecerse (a)]]** - to look like, to resemble / быть похожим (на)
 - **pasarlo** - to have a (good/bad) time / проводить время
 - **pasear** - to stroll, to walk / прогуливаться
 - **pedir** (e->i) - to ask for, order / просить, заказывать
@@ -242,6 +245,7 @@ tags: [vocabulario, verbos]
 - **romper** - to break / ломать
 - **sacar** - to take out / вынимать, доставать
 - **[[Verbos/salir|salir]]** - to go out, to leave / выходить
+- **salir con** - to date / встречаться с
 - **secar** - to dry / сушить
 - **secarse** - to dry oneself / вытираться, сушиться
 - **seguir** - to follow, to continue / следовать, продолжать

@@ -7,6 +7,8 @@ tags:
 ---
 # Carácter y Personalidad
 
+Ver también: [[Carácter - Parejas de adjetivos]] (16 parejas de opuestos).
+
 ## Adjetivos de Personalidad
 
 | **Adjetivo**      | **Ejemplo Masculino**                   | **Ejemplo Femenino**                    | **Descripción**                                                  |

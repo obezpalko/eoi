@@ -72,6 +72,9 @@ tags: [vocabulario, sustantivos]
 - **la bicicleta** - bicycle / велосипед
 - **el bigote** - moustache / усы
 - **Blancanieves** - Snow White / Белоснежка
+- **la blusa** - blouse / блузка
+- **el blusón** - smock, long loose shirt / блуза-рубаха
+- **la boca** - mouth / рот
 - **el bocadillo** - sandwich / бутерброд
 - **la boda** - wedding / свадьба
 - **la bolera** - bowling alley / боулинг
@@ -100,6 +103,7 @@ tags: [vocabulario, sustantivos]
 - **el calabacín** - zucchini / кабачок
 - **el calamar** - squid / кальмар
 - **la calculadora** - calculator / калькулятор
+- **la calefacción central** - central heating / центральное отопление
 - **el camarero / la camarera** - waiter / waitress / официант, официантка
 - **el campamento** - camp / лагерь
 - **la canasta** - basket / корзина
@@ -118,6 +122,7 @@ tags: [vocabulario, sustantivos]
 - **el cebiche** - ceviche / севиче
 - **la cebolla** - onion / лук
 - **la cebra** - zebra / зебра
+- **la ceja** - eyebrow / бровь
 - **la cena** - dinner / ужин
 - **Cenicienta** - Cinderella / Золушка
 - **la ceniza** - ash / пепел
@@ -141,6 +146,7 @@ tags: [vocabulario, sustantivos]
 - **el clavo** - nail / гвоздь
 - **el clima** - climate / климат
 - **el cochinillo** - suckling pig / поросенок
+- **la cocina americana** - open-plan kitchen / открытая кухня
 - **el cojín** - cushion / подушка (декоративная)
 - **el cojón (vulgar)** - testicle / яйцо (вульг.)
 - **la col** - cabbage / капуста
@@ -176,6 +182,7 @@ tags: [vocabulario, sustantivos]
 - **las declinaciones** - declensions / склонения
 - **el dedo** - finger / палец
 - **el desayuno** - breakfast / завтрак
+- **el despacho** - office, study / кабинет
 - **el destornillador** - screwdriver / отвёртка
 - **la destreza** - skill, dexterity / мастерство, ловкость
 - **el diamante** - diamond / алмаз
@@ -186,6 +193,7 @@ tags: [vocabulario, sustantivos]
 - **el director / la directora** - director / режиссёр
 - **el diseñador / la diseñadora** - designer / дизайнер
 - **la droga** - drug / наркотик
+- **la economía lingüística** - linguistic economy / языковая экономия
 - **la edad** - age / возраст
 - **el efectivo** - cash / наличные dinero
 - **el elefante** - elephant / слон
@@ -275,6 +283,8 @@ tags: [vocabulario, sustantivos]
 - **el idioma** - language / язык
 - **la ilusión** - excitement, hope / радостное ожидание, надежда
 - **el imán** - magnet / магнит
+- **el inconveniente** - drawback / недостаток, минус
+- **el/la inversor/a** - investor / инвестор
 - **el infierno** - hell / ад
 - **el inglés** - English / английский язык
 - **la inseguridad** - insecurity / неуверенность
@@ -340,6 +350,8 @@ tags: [vocabulario, sustantivos]
 - **la mejilla** - cheek / щека
 - **el melocotón** - peach / персик
 - **el melón** - melon / дыня
+- **la mentalidad** - mentality / менталитет, склад ума
+- **el mentón** - chin / подбородок
 - **el menú** - menu / меню
 - **el menú del día** - daily special menu / меню дня
 - **el mercadillo** - street market / блошиный рынок, ярмарка
@@ -347,6 +359,7 @@ tags: [vocabulario, sustantivos]
 - **la merluza** - hake / мерлуза
 - **el metal** - metal / металл
 - **el miedo** - fear / страх
+- **el miembro** - member / член
 - **el mimbre** - wicker / лоза
 - **la minúscula** - lowercase letter / строчная буква
 - **la moneda** - coin, currency / монета, валюта
@@ -357,11 +370,13 @@ tags: [vocabulario, sustantivos]
 - **la nacionalidad** - nationality / национальность
 - **el nailon** - nylon / нейлон
 - **la nana** - lullaby / колыбельная (нана)
+- **la nariz** - nose / нос
 - **la natación** - swimming / плавание
 - **la navaja** - pocket knife / складной нож
 - **la nevera** - fridge / холодильник
 - **la niebla** - fog / туман
 - **el nivel** - spirit level; level / строительный уровень; уровень
+- **el nivel adquisitivo** - purchasing power, income level / уровень достатка
 - **el nombre** - name / имя
 - **la nube** - cloud / облако
 - **la nuez** - walnut / грецкий орех
@@ -374,6 +389,7 @@ tags: [vocabulario, sustantivos]
 - **la olla rápida / exprés** - pressure cooker / скороварка
 - **el olor** - smell / запах
 - **la onomatopeya** - onomatopoeia / ономатопея
+- **la oreja** - ear / ухо (ушная раковина)
 - **el orgullo** - pride / гордость
 - **la orilla** - shore, bank / берег
 - **el oro** - gold / золото
@@ -390,6 +406,7 @@ tags: [vocabulario, sustantivos]
 - **la parada de autobús** - bus stop / автобусная остановка
 - **el paraguas** - umbrella / зонт
 - **el paraíso** - paradise / рай
+- **la parcela** - plot of land / участок земли
 - **el/la pariente** - relative / родственник, родственница
 - **el paso de peatones** - pedestrian crossing / пешеходный переход
 - **las patatas fritas** - French fries / жареный картофель
@@ -397,6 +414,7 @@ tags: [vocabulario, sustantivos]
 - **el patito** - duckling / утенок
 - **la pecera** - fishbowl / аквариум (шарообразный)
 - **el pedo** - fart / пук
+- **el peinado** - hairstyle / причёска
 - **el peine** - comb / гребень, расчёска-гребешок
 - **la pelea** - fight, quarrel / драка, ссора
 - **la película** - film, movie / фильм
@@ -409,6 +427,7 @@ tags: [vocabulario, sustantivos]
 - **la perilla** - goatee / эспаньолка
 - **el perrito caliente** - hot dog / хот-дог
 - **el pescado** - fish (caught/food) / рыба (еда)
+- **la pestaña** - eyelash / ресница
 - **el pez** - fish (living) / живая рыба
 - **la piedra** - stone / камень
 - **la piel** - leather, skin / кожа
@@ -475,6 +494,7 @@ tags: [vocabulario, sustantivos]
 - **la seda** - silk / шёлк
 - **el seguidor** - follower / последователь, подписчик
 - **el semáforo** - traffic light / светофор
+- **la señal de alarma** - red flag, warning sign / тревожный сигнал, красный флаг
 - **el seno** - breast, bosom / грудь, пазуха
 - **el serrucho** - hand saw / ножовка
 - **el servicio** - service, restroom / служебное помещение, туалет
@@ -487,6 +507,7 @@ tags: [vocabulario, sustantivos]
 - **el solsticio** - solstice / солнцестояние
 - **la sombrilla** - sunshade, beach umbrella / зонтик (от солнца)
 - **la suciedad** - dirtiness / грязь
+- **la sudadera** - sweatshirt, hoodie / толстовка
 - **el suelo** - floor / пол
 - **la sugerencia** - suggestion / предложение
 - **el sujetador** - bra / бюстгальтер

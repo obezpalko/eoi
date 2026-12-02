@@ -11,11 +11,11 @@ Ver también: [[Aquí, ahí, allí]] (adverbios de lugar) · [[../30-Vocabulario
 
 ## 📌 1. Diferencia por distancia en el ESPACIO
 
-| Demostrativo | Distancia física | Equivalente (EN) | Equivalente (RU) |
-| :--- | :--- | :--- | :--- |
-| **ESTE** (esta, estos, estas) | Cerca de **mí** (el que habla) | *this / these* | этот, эта, это, эти |
-| **ESE** (esa, esos, esas) | Cerca de **ti** (el que escucha) o distancia media | *that / those* | тот, та, то, те (рядом с тобой / недалеко) |
-| **AQUEL** (aquella, aquellos, aquellas) | Lejos de **mí y de ti** (lejos de ambos) | *that / those (over there)* | вон тот, вон та, вон то, вон те (далеко) |
+| Demostrativo                            | Distancia física                                   | Equivalente (EN)            | Equivalente (RU)                           |
+| :-------------------------------------- | :------------------------------------------------- | :-------------------------- | :----------------------------------------- |
+| **ESTE** (esta, estos, estas)           | Cerca de **mí** (el que habla)                     | *this / these*              | этот, эта, это, эти                        |
+| **ESE** (esa, esos, esas)               | Cerca de **ti** (el que escucha) o distancia media | *that / those*              | тот, та, то, те (рядом с тобой / недалеко) |
+| **AQUEL** (aquella, aquellos, aquellas) | Lejos de **mí y de ti** (lejos de ambos)           | *that / those (over there)* | вон тот, вон та, вон то, вон те (далеко)   |
 
 ---
 

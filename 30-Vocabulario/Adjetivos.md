@@ -6,9 +6,13 @@ tags: [vocabulario, adjetivos]
 - **aburrido/a** - boring, bored / скучный, скучающий
 - **acogedor/a** - cozy / уютный
 - **acompañado/a** - accompanied / сопровождаемый
+- **adosado/a** - terraced (house) / таунхаус, смежный
 - **agitado/a** - agitated / взволнованный, возбужденный
 - **agotado/a** - exhausted / истощенный, изнуренный
 - **agradecido/a** - grateful / благодарный
+- **Ahorrador/a** - thrifty / экономный
+- **aislado/a** - isolated; insulated / уединённый; утеплённый
+- **Alarmista** - alarmist / паникёр, алармист
 - **alegre** - happy, cheerful / веселый, радостный
 - **amable** - kind, friendly / любезный, вежливый
 - **ambiguo/a** - ambiguous, unclear / неоднозначный, двусмысленный
@@ -20,6 +24,7 @@ tags: [vocabulario, adjetivos]
 - **apático/a** - apathetic / апатичный
 - **arreglado/a** - fixed, tidied / исправленный, приведенный в порядок
 - **asustado/a** - scared / испуганный
+- **Atrevido/a** - bold / смелый, дерзкий
 - **avergonzado/a** - embarrassed, ashamed / пристыженный, смущенный
 - **bajo/a** - short (stature) / низкий
 - **barato/a** - cheap / дешевый
@@ -29,6 +34,7 @@ tags: [vocabulario, adjetivos]
 - **bueno/a** - good / хороший
 - **bullicioso/a** - noisy, bustling / шумный, суетливый
 - **caliente** - hot / горячий
+- **Callado/a** - quiet / молчаливый
 - **calmado/a** - calm / спокойный
 - **caluroso/a** - hot (person/weather) / жаркий
 - **calvo/a** - bald / лысый
@@ -38,9 +44,12 @@ tags: [vocabulario, adjetivos]
 - **cariñoso/a** - affectionate / ласковый
 - **caro/a** - expensive / дорогой
 - **casado/a** - married / женатый, замужняя
+- **Casero/a** - homebody / домосед
 - **chulo/a** - cool / крутой, классный
 - **cómodo/a** - comfortable / удобный
 - **comprometido/a** - engaged / обрученный, обрученная
+- **Confiado/a** - trusting / доверчивый
+- **Conformista** - easily content / непритязательный, конформист
 - **confundido/a** - confused / растерянный
 - **congelado/a** - frozen / замороженный
 - **contento/a** - happy, content / довольный
@@ -53,7 +62,9 @@ tags: [vocabulario, adjetivos]
 - **débil** - weak / слабый
 - **delgado/a** - slim / стройный
 - **dependiente de campo** - field-dependent / полезависимый
+- **Derrochador/a** - spendthrift / расточительный
 - **desamorado/a** - indifferent, unloving / нелюбящий, равнодушный
+- **Desconfiado/a** - distrustful / недоверчивый
 - **descuidado/a** - neglected, careless / запущенный, небрежный
 - **despejado/a** - clear (weather) / ясный, безоблачный
 - **difícil** - difficult / трудный
@@ -73,10 +84,12 @@ tags: [vocabulario, adjetivos]
 - **estrecho/a** - narrow / узкий
 - **estresado/a** - stressed / в стрессе
 - **extranjero/a** - foreign, foreigner / иностранный, иностранец
+- **Extrovertido/a** - outgoing / экстравертированный, общительный
 - **fácil** - easy / легкий
 - **facilísimo/a** - very easy / очень легкий
 - **feliz** - happy / счастливый
 - **feo/a** - ugly / некрасивый
+- **Fiestero/a** - party-loving / тусовщик, любящий вечеринки
 - **fino/a** - thin, fine / тонкий
 - **flaco/a** - thin / худой
 - **frío/a** - cold / холодный
@@ -92,10 +105,14 @@ tags: [vocabulario, adjetivos]
 - **gratuito/a** - free (no cost) / бесплатный
 - **grosero/a** - rude, impolite / грубый, невежливый
 - **guapo/a** - handsome, beautiful / красивый
+- **Hablador/a** - talkative / разговорчивый
 - **harto/a** - fed up / сытый по горло
 - **hermético/a** - reserved, closed / замкнутый, закрытый
+- **Hiperactivo/a** - hyperactive / гиперактивный
 - **ilusionado/a** - excited, hopeful / воодушевлённый
+- **Impaciente** - impatient / нетерпеливый
 - **imprescindible** - essential, indispensable / необходимый, незаменимый
+- **Impulsivo/a** - impulsive / импульсивный
 - **independiente de campo** - field-independent / поленезависимый
 - **indiferente** - indifferent / безразличный
 - **infinito/a** - infinite / бесконечный
@@ -113,7 +130,9 @@ tags: [vocabulario, adjetivos]
 - **loco/a** - crazy / сумасшедший
 - **majo/a** - nice, lovely (colloquial) / милый, славный (разг.)
 - **malo/a** - bad / плохой
+- **Mañanero/a** - morning person / «жаворонок», утренний
 - **manchego/a** - from La Mancha / манчего
+- **Mandón/a** - bossy / любящий командовать, властный
 - **mejor** - better / лучший
 - **melancólico/a** - melancholy / меланхоличный
 - **miedoso/a** - fearful / боязливый
@@ -124,8 +143,12 @@ tags: [vocabulario, adjetivos]
 - **nervioso/a** - nervous / нервный
 - **nocturno/a** - nocturnal, night / ночной
 - **nublado/a** - cloudy / облачный
+- **Obediente** - obedient / послушный
+- **ondulado/a** - wavy / волнистый
 - **optimista** - optimistic / оптимистичный
 - **orgulloso/a** - proud / гордый
+- **Paciente** - patient / терпеливый
+- **pareado/a** - semi-detached / дуплекс (общая стена с одной стороны)
 - **peor** - worse / худший
 - **pequeño/a** - small / маленький
 - **perezoso/a** - lazy / ленивый
@@ -133,9 +156,13 @@ tags: [vocabulario, adjetivos]
 - **pesimista** - pessimistic / пессимистичный
 - **pintoresco/a** - picturesque / живописный
 - **preocupado/a** - worried / обеспокоенный
+- **prometido/a** - engaged / помолвленный
+- **Quejica** - complainer / нытик, ворчун
 - **rápido/a** - fast / быстрый
+- **Realista** - realistic / реалистичный
 - **rectangular** - rectangular / прямоугольный
 - **redondo/a** - round / круглый
+- **Reflexivo/a** - reflective / рассудительный, вдумчивый
 - **relajado/a** - relaxed / расслабленный
 - **resfriado/a** - having a cold / простуженный
 - **ridículo/a** - ridiculous / нелепый, смешной
@@ -144,14 +171,17 @@ tags: [vocabulario, adjetivos]
 - **sano/a** - healthy / здоровый
 - **seguro/a** - safe, sure / безопасный, уверенный
 - **separado/a** - separated / разошедшийся, разошедшаяся
+- **Sereno/a** - calm / спокойный, хладнокровный
 - **serio/a** - serious / серьезный
 - **sofisticado/a** - sophisticated / утончённый, изысканный
 - **soleado/a** - sunny / солнечный
 - **soltero/a** - single / холостой, незамужняя
+- **Soñador/a** - dreamy / мечтательный
 - **sorprendido/a** - surprised / удивленный
 - **temeroso/a** - fearful / боязливый
 - **templado/a** - temperate, mild / умеренный
 - **tenso/a** - tense / напряженный
+- **Tímido/a** - shy / застенчивый, робкий
 - **tonto/a** - silly, stupid / глупый
 - **tranquilo/a** - calm, quiet / спокойный, тихий
 - **triste** - sad / грустный

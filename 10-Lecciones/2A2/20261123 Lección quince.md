@@ -14,8 +14,8 @@ tags:
 
 ### Carácter
 
-| Español | English | Русский |
-| :--- | :--- | :--- |
+| Español                                                                                          | English                                   | Русский                                     |
+| :----------------------------------------------------------------------------------------------- | :---------------------------------------- | :------------------------------------------ |
 | De carácter, soy bastante **alegre** y **activa**. *(modelo del libro; un hombre dice «activo»)* | By nature, I'm quite cheerful and active. | По характеру я довольно весёлый и активный. |
 
 Vocabulario: [[../../30-Vocabulario/Temas/Carácter|Carácter]].
@@ -94,11 +94,11 @@ Estas palabras están incorporadas a [[../../30-Vocabulario/Sustantivos|Sustanti
 
 | Página | Ejercicios | Hecho |
 | :----: | :--------- | :---: |
-|  167   | 10, 12     |   ☐   |
+|  167   | 10, 12     |   ✅   |
 |  168   | 14         |   ☐   |
 |  169   | 15         |   ☐   |
 
 ---
 
 **Navegación:**
-[[20261116 Lección trece|⬅️ Lección anterior]] | [[../../index|🏠 Inicio]] | [[#Deberes|📝 Deberes]] | Lección siguiente ➡️
+[[20261116 Lección trece|⬅️ Lección anterior]] | [[../../index|🏠 Inicio]] | [[#Deberes|📝 Deberes]] | [[20261125 Lección dieciséis|Lección siguiente ➡️]]

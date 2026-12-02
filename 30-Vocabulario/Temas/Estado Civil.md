@@ -20,6 +20,8 @@ El estado civil describe la situación administrativa y personal de una persona 
 | ![[Estado Civil/comprometido.jpg]] | **Comprometido / Comprometida** | Tiene intención de casarse pronto. | Lleva el anillo de compromiso. |
 | ![[Estado Civil/pareja_hecho.jpg]] | **Pareja de hecho** | Convivencia legal sin matrimonio. | Inscritos en un registro oficial. |
 
+Ver también: [[Relaciones de pareja]] (estar / tener / salir con, *prometido* vs. *comprometido*).
+
 ## Reglas Gramaticales: ¿Ser o Estar?
 
 Esta es una de las dudas más frecuentes para los estudiantes de español.
