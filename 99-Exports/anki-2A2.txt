@@ -591,3 +591,84 @@ tienes que + infinitivo	тебе надо …	2A2 expresion
 va (muy) bien + infinitivo	(очень) хорошо …	2A2 expresion
 Vale	Ладно	2A2 expresion
 Vivo en...	Я живу в...	2A2 expresion
+adosado/a	таунхаус, смежный	2A2 lecciones_16_18 adjetivo
+Ahorrador/a	экономный	2A2 lecciones_16_18 adjetivo
+aislado/a	уединённый; утеплённый	2A2 lecciones_16_18 adjetivo
+Alarmista	паникёр, алармист	2A2 lecciones_16_18 adjetivo
+Atrevido/a	смелый, дерзкий	2A2 lecciones_16_18 adjetivo
+Callado/a	молчаливый	2A2 lecciones_16_18 adjetivo
+Casero/a	домосед	2A2 lecciones_16_18 adjetivo
+Confiado/a	доверчивый	2A2 lecciones_16_18 adjetivo
+Conformista	непритязательный, конформист	2A2 lecciones_16_18 adjetivo
+Derrochador/a	расточительный	2A2 lecciones_16_18 adjetivo
+Desconfiado/a	недоверчивый	2A2 lecciones_16_18 adjetivo
+Extrovertido/a	экстравертированный, общительный	2A2 lecciones_16_18 adjetivo
+Fiestero/a	тусовщик, любящий вечеринки	2A2 lecciones_16_18 adjetivo
+Hablador/a	разговорчивый	2A2 lecciones_16_18 adjetivo
+Hiperactivo/a	гиперактивный	2A2 lecciones_16_18 adjetivo
+Impaciente	нетерпеливый	2A2 lecciones_16_18 adjetivo
+Impulsivo/a	импульсивный	2A2 lecciones_16_18 adjetivo
+Mañanero/a	«жаворонок», утренний	2A2 lecciones_16_18 adjetivo
+Mandón/a	любящий командовать, властный	2A2 lecciones_16_18 adjetivo
+Obediente	послушный	2A2 lecciones_16_18 adjetivo
+ondulado/a	волнистый	2A2 lecciones_16_18 adjetivo
+Paciente	терпеливый	2A2 lecciones_16_18 adjetivo
+pareado/a	дуплекс (общая стена с одной стороны)	2A2 lecciones_16_18 adjetivo
+prometido/a	помолвленный	2A2 lecciones_16_18 adjetivo
+Quejica	нытик, ворчун	2A2 lecciones_16_18 adjetivo
+Realista	реалистичный	2A2 lecciones_16_18 adjetivo
+Reflexivo/a	рассудительный, вдумчивый	2A2 lecciones_16_18 adjetivo
+Sereno/a	спокойный, хладнокровный	2A2 lecciones_16_18 adjetivo
+Soñador/a	мечтательный	2A2 lecciones_16_18 adjetivo
+Tímido/a	застенчивый, робкий	2A2 lecciones_16_18 adjetivo
+la blusa	блузка	2A2 lecciones_16_18 sustantivo
+el blusón	блуза-рубаха	2A2 lecciones_16_18 sustantivo
+la boca	рот	2A2 lecciones_16_18 sustantivo
+la calefacción central	центральное отопление	2A2 lecciones_16_18 sustantivo
+la ceja	бровь	2A2 lecciones_16_18 sustantivo
+la cocina americana	открытая кухня	2A2 lecciones_16_18 sustantivo
+el despacho	кабинет	2A2 lecciones_16_18 sustantivo
+la economía lingüística	языковая экономия	2A2 lecciones_16_18 sustantivo
+el inconveniente	недостаток, минус	2A2 lecciones_16_18 sustantivo
+el/la inversor/a	инвестор	2A2 lecciones_16_18 sustantivo
+la mentalidad	менталитет, склад ума	2A2 lecciones_16_18 sustantivo
+el mentón	подбородок	2A2 lecciones_16_18 sustantivo
+el miembro	член	2A2 lecciones_16_18 sustantivo
+la nariz	нос	2A2 lecciones_16_18 sustantivo
+el nivel adquisitivo	уровень достатка	2A2 lecciones_16_18 sustantivo
+la oreja	ухо (ушная раковина)	2A2 lecciones_16_18 sustantivo
+la parcela	участок земли	2A2 lecciones_16_18 sustantivo
+el peinado	причёска	2A2 lecciones_16_18 sustantivo
+la pestaña	ресница	2A2 lecciones_16_18 sustantivo
+la señal de alarma	тревожный сигнал, красный флаг	2A2 lecciones_16_18 sustantivo
+la sudadera	толстовка	2A2 lecciones_16_18 sustantivo
+desahuciar	выселять (за неуплату)	2A2 lecciones_16_18 verbo
+medir	измерять, иметь рост	2A2 lecciones_16_18 verbo
+parecerse (a)	быть похожим (на)	2A2 lecciones_16_18 verbo
+salir con	встречаться с	2A2 lecciones_16_18 verbo
+la camiseta sin mangas / de tirantes	топ на бретельках	2A2 lecciones_16_18 expresion
+la chaqueta de cuero auténtico	куртка из натуральной кожи	2A2 lecciones_16_18 expresion
+la chaqueta de piel sintética	куртка из искусственной кожи	2A2 lecciones_16_18 expresion
+estar prometido/a	быть помолвленным	2A2 lecciones_16_18 expresion
+me parece (que)	мне кажется (что)	2A2 lecciones_16_18 expresion
+el pelo ondulado	волнистые волосы	2A2 lecciones_16_18 expresion
+la sudadera con capucha	толстовка с капюшоном	2A2 lecciones_16_18 expresion
+tener encanto	быть очаровательным, с шармом	2A2 lecciones_16_18 expresion
+parecerse a	быть похожим на	2A2 lecciones_16_18 gramatica
+se parecen en…	они похожи (чем-л.)	2A2 lecciones_16_18 gramatica
+No se parecen en nada.	Они совсем не похожи.	2A2 lecciones_16_18 gramatica
+¿A quién te pareces?	На кого ты похож(а)?	2A2 lecciones_16_18 gramatica
+A mí me parece + adj.	Мне кажется / по-моему	2A2 lecciones_16_18 gramatica
+un amigo mío	один из моих друзей	2A2 lecciones_16_18 gramatica
+el mío / la mía / los míos / las mías	мой / моя / мои	2A2 lecciones_16_18 gramatica
+el de / el que (identificar)	тот, что с… / тот, который…	2A2 lecciones_16_18 gramatica
+Es la de la sudadera roja.	Это та, что в красной толстовке.	2A2 lecciones_16_18 gramatica
+Es el que lleva gafas.	Это тот, кто в очках.	2A2 lecciones_16_18 gramatica
+estar soltero/a / casado/a / divorciado/a	быть холостым / женатым / разведённым	2A2 lecciones_16_18 pareja
+tener novio/a	иметь парня/девушку	2A2 lecciones_16_18 pareja
+prometido/a ≠ comprometido/a	помолвленный ≠ занятый, ангажированный	2A2 lecciones_16_18 pareja
+la casa adosada / pareada	таунхаус / дуплекс	2A2 lecciones_16_18 vivienda
+la familia numerosa	многодетная семья	2A2 lecciones_16_18 vivienda
+el chalé	вилла, отдельный дом	2A2 lecciones_16_18 vivienda
+el piso compartido	съёмная квартира с соседями	2A2 lecciones_16_18 vivienda
+la ubicación / la localización	расположение	2A2 lecciones_16_18 vivienda
