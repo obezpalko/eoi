@@ -672,3 +672,69 @@ la familia numerosa	многодетная семья	2A2 lecciones_16_18 vivien
 el chalé	вилла, отдельный дом	2A2 lecciones_16_18 vivienda
 el piso compartido	съёмная квартира с соседями	2A2 lecciones_16_18 vivienda
 la ubicación / la localización	расположение	2A2 lecciones_16_18 vivienda
+cuadrado/a	квадратный	2A2 lecciones_19_20 adjetivo
+mediano/a	средний	2A2 lecciones_19_20 adjetivo
+triangular	треугольный	2A2 lecciones_19_20 adjetivo
+las afueras	окраина	2A2 lecciones_19_20 sustantivo
+el aparador	буфет, сервант	2A2 lecciones_19_20 sustantivo
+el aparato	прибор, аппарат	2A2 lecciones_19_20 sustantivo
+la butaca	кресло, театральное кресло	2A2 lecciones_19_20 sustantivo
+la cafetera	кофеварка	2A2 lecciones_19_20 sustantivo
+la cómoda	комод	2A2 lecciones_19_20 sustantivo
+las contraventanas	ставни	2A2 lecciones_19_20 sustantivo
+el despertador	будильник	2A2 lecciones_19_20 sustantivo
+el electrodoméstico	бытовая техника	2A2 lecciones_19_20 sustantivo
+el equipo de música	музыкальный центр	2A2 lecciones_19_20 sustantivo
+el espejo	зеркало	2A2 lecciones_19_20 sustantivo
+el hervidor de agua	электрический чайник	2A2 lecciones_19_20 sustantivo
+el horno	духовка	2A2 lecciones_19_20 sustantivo
+la lámpara	лампа	2A2 lecciones_19_20 sustantivo
+la lavadora	стиральная машина	2A2 lecciones_19_20 sustantivo
+el lavavajillas	посудомоечная машина	2A2 lecciones_19_20 sustantivo
+la lonja	рыбная биржа, торговый зал	2A2 lecciones_19_20 sustantivo
+la maceta	цветочный горшок	2A2 lecciones_19_20 sustantivo
+el maletero	багажник	2A2 lecciones_19_20 sustantivo
+la mesilla de noche	прикроватная тумбочка	2A2 lecciones_19_20 sustantivo
+el microondas	микроволновка	2A2 lecciones_19_20 sustantivo
+la porcelana	фарфор	2A2 lecciones_19_20 sustantivo
+el recibidor	прихожая	2A2 lecciones_19_20 sustantivo
+el respaldo	спинка	2A2 lecciones_19_20 sustantivo
+el salón	гостиная	2A2 lecciones_19_20 sustantivo
+el secador de pelo	фен	2A2 lecciones_19_20 sustantivo
+el sillón	кресло	2A2 lecciones_19_20 sustantivo
+el taburete	табурет	2A2 lecciones_19_20 sustantivo
+la tarea doméstica	домашнее дело	2A2 lecciones_19_20 sustantivo
+el televisor	телевизор	2A2 lecciones_19_20 sustantivo
+la terraza	терраса	2A2 lecciones_19_20 sustantivo
+el trastero	кладовка	2A2 lecciones_19_20 sustantivo
+el utensilio de cocina	кухонная утварь	2A2 lecciones_19_20 sustantivo
+acostarse	ложиться спать	2A2 lecciones_19_20 verbo
+¿De qué es…?	Из чего это сделано?	2A2 lecciones_19_20 expresion
+es de madera / metal / plástico	пластика	2A2 lecciones_19_20 expresion
+la piel sintética / la polipiel	искусственная кожа	2A2 lecciones_19_20 expresion
+poner el lavavajillas	загрузить посудомойку	2A2 lecciones_19_20 expresion
+sirve para…	служит для…	2A2 lecciones_19_20 expresion
+suele ser de…	обычно из…	2A2 lecciones_19_20 expresion
+¿De qué es esta mesa?	Из чего сделан этот стол?	2A2 lecciones_19_20 gramatica
+Esta mesa es de madera.	Этот стол деревянный.	2A2 lecciones_19_20 gramatica
+Hay un sillón en el salón.	В гостиной есть кресло.	2A2 lecciones_19_20 gramatica
+El sillón está al lado de la ventana.	Кресло стоит у окна.	2A2 lecciones_19_20 gramatica
+encima de / debajo de	на, над / под	2A2 lecciones_19_20 gramatica
+al lado de / entre	рядом с / между	2A2 lecciones_19_20 gramatica
+detrás de / delante de	позади / перед	2A2 lecciones_19_20 gramatica
+a la derecha / izquierda de	справа / слева от	2A2 lecciones_19_20 gramatica
+el mío / la mía	мой / моя (вместо существительного)	2A2 lecciones_19_20 gramatica
+el tuyo / la tuya	твой / твоя	2A2 lecciones_19_20 gramatica
+el nuestro / la nuestra	наш / наша	2A2 lecciones_19_20 gramatica
+más … que …	больше / -ее, чем …	2A2 lecciones_19_20 gramatica
+menos … que …	меньше / менее, чем …	2A2 lecciones_19_20 gramatica
+tan … como …	такой же … как …	2A2 lecciones_19_20 gramatica
+tanto/a/os/as … como …	столько же … сколько …	2A2 lecciones_19_20 gramatica
+mejor / peor	лучше / хуже	2A2 lecciones_19_20 gramatica
+un gran hombre / un hombre grande	великий человек / крупный мужчина	2A2 lecciones_19_20 gramatica
+una gran ciudad / una casa grande	крупный город / большой дом	2A2 lecciones_19_20 gramatica
+piel vs. cuero	кожа (общая) vs. выделанная кожа	2A2 lecciones_19_20 vocab
+butaca vs. sillón	театральное/изящное кресло vs. домашнее кресло	2A2 lecciones_19_20 vocab
+Es un mueble / electrodoméstico / aparato…	Это мебель / бытовая техника / прибор…	2A2 lecciones_19_20 vocab
+redondo / cuadrado / rectangular / triangular	круглый / квадратный / прямоугольный / треугольный	2A2 lecciones_19_20 vocab
+Veo, veo. ¿Qué ves? Una cosita.	Вижу, вижу. Что видишь? Кое-что.	2A2 lecciones_19_20 vocab
