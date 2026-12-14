@@ -36,6 +36,7 @@ tags: [vocabulario, sustantivos]
 - **la ansiedad** - anxiety / тревога
 - **el antecedente** - antecedent / антецедент
 - **el aparador** - sideboard / буфет, сервант
+- **el aparato** - device, gadget / прибор, аппарат
 - **el aparcamiento** - parking lot / парковка
 - **el apellido** - surname, last name / фамилия
 - **el apio** - celery / сельдерей
@@ -94,6 +95,7 @@ tags: [vocabulario, sustantivos]
 - **la bruja** - witch / ведьма
 - **el bullicio** - bustle, noise / шум, суета
 - **el burro** - donkey / oсел
+- **la butaca** - armchair, theatre seat / кресло, театральное кресло
 - **el buzón** - mailbox / почтовый ящик
 - **el caballo** - horse / лошадь
 - **la cabaña** - cabin, hut / хижина
@@ -166,6 +168,7 @@ tags: [vocabulario, sustantivos]
 - **el consejo** - advice / совет
 - **la consonante** - consonant / согласная
 - **el contenedor** - container, dumpster / контейнер
+- **las contraventanas** - shutters / ставни
 - **el correo electrónico** - email / электронная почта
 - **correos** - post office / почта
 - **la cremallera** - zipper / молния
@@ -201,6 +204,7 @@ tags: [vocabulario, sustantivos]
 - **la economía lingüística** - linguistic economy / языковая экономия
 - **la edad** - age / возраст
 - **el efectivo** - cash / наличные dinero
+- **el electrodoméstico** - household appliance / бытовая техника
 - **el elefante** - elephant / слон
 - **el embutido** - cold meat, sausage / колбасное изделие
 - **los embutidos** - cured sausages and meats / колбасные изделия
@@ -276,6 +280,7 @@ tags: [vocabulario, sustantivos]
 - **el helado** - ice cream / мороженое
 - **la herida** - wound / рана
 - **la herramienta** - tool / инструмент
+- **el hervidor de agua** - kettle / электрический чайник
 - **el hinojo** - fennel / фенхель
 - **la historia** - story, history / история
 - **el holgazán** - lazy person / бездельник
@@ -321,6 +326,7 @@ tags: [vocabulario, sustantivos]
 - **el lavadero** - laundry area (hand wash) / прачечная (ручная стирка)
 - **la lavadora** - washing machine / стиральная машина
 - **la lavandería** - laundry / прачечная
+- **el lavavajillas** - dishwasher / посудомоечная машина
 - **la leche condensada** - condensed milk / сгущенное молоко
 - **la lechuga** - lettuce / салат
 - **las legumbres** - legumes, pulses / бобовые
@@ -338,12 +344,15 @@ tags: [vocabulario, sustantivos]
 - **la llave inglesa** - adjustable wrench / разводной ключ
 - **el llavero** - keychain / брелок
 - **el logro** - achievement, accomplishment / достижение
+- **la lonja** - fish market, exchange hall / рыбная биржа, торговый зал
 - **el lunar** - mole, polka dot / родинка, горошек
+- **la maceta** - flowerpot / цветочный горшок
 - **la madera** - wood / дерево
 - **la madre** - mother / мать
 - **el madroño** - strawberry tree fruit / земляничное дерево (плод)
 - **la madrugada** - early morning / рассвет, раннее утро
 - **el maíz** - corn / кукуруза
+- **el maletero** - car boot, trunk / багажник
 - **la mamá** - mom / мама
 - **la mancha** - stain / пятно
 - **el mango** - mango / манго
@@ -369,6 +378,7 @@ tags: [vocabulario, sustantivos]
 - **la merluza** - hake / мерлуза
 - **la mesilla de noche** - bedside table / прикроватная тумбочка
 - **el metal** - metal / металл
+- **el microondas** - microwave / микроволновка
 - **el miedo** - fear / страх
 - **el miembro** - member / член
 - **el mimbre** - wicker / лоза
@@ -460,6 +470,7 @@ tags: [vocabulario, sustantivos]
 - **el polideportivo** - sports center / спорткомплекс
 - **el polvo** - dust / пыль
 - **el pomelo** - grapefruit / грейпфрут
+- **la porcelana** - porcelain / фарфор
 - **el prendedor** - brooch, pin / брошь, булавка
 - **la profesión** - profession / профессия
 - **la propina** - tip / чаевые
@@ -486,6 +497,7 @@ tags: [vocabulario, sustantivos]
 - **la resaca** - hangover / похмелье
 - **la reserva** - reservation / бронь, резерв
 - **la residencia** - residence / место жительства
+- **el respaldo** - backrest / спинка
 - **el reto** - challenge / вызов, испытание
 - **el retraso** - delay, lateness / опоздание, задержка
 - **el retrato** - portrait / портрет
@@ -503,6 +515,7 @@ tags: [vocabulario, sustantivos]
 - **el salmorejo** - salmorejo / сальморехо
 - **el salón** - living room / гостиная
 - **la sandía** - watermelon / арбуз
+- **el secador de pelo** - hair dryer / фен
 - **la sed** - thirst / жажда
 - **la seda** - silk / шёлк
 - **el seguidor** - follower / последователь, подписчик
@@ -526,11 +539,13 @@ tags: [vocabulario, sustantivos]
 - **la sugerencia** - suggestion / предложение
 - **el sujetador** - bra / бюстгальтер
 - **la sustitución** - replacement / замена
+- **el taburete** - stool / табурет
 - **la tachuela** - tack, stud / кнопка, заклепка
 - **el taladro** - drill / дрель
 - **el taller** - workshop / мастерская
 - **la tapa** - lid, cover, tapa / крышка, тапа
 - **la taquilla** - locker, ticket office / шкафчик, билетная касса
+- **la tarea doméstica** - household chore / домашнее дело
 - **la taza** - cup, mug / чашка, кружка
 - **el teatro** - theater / театр
 - **el teclado** - keyboard / клавиатура
@@ -556,6 +571,7 @@ tags: [vocabulario, sustantivos]
 - **la torre** - tower (CPU) / системный блок
 - **la tortilla de patatas** - Spanish omelette / испанская тортилья
 - **el trabalenguas** - tongue twister / скороговорка
+- **el trastero** - storage room / кладовка
 - **los tres cerditos** - the three little pigs / три поросёнка
 - **la tristeza** - sadness / грусть
 - **el trueno** - thunder / гром
@@ -568,6 +584,7 @@ tags: [vocabulario, sustantivos]
 - **la uña** - nail / ноготь
 - **urgencias** - emergency room / отделение скорой помощи
 - **el usuario** - user / пользователь
+- **el utensilio de cocina** - kitchen utensil / кухонная утварь
 - **la uva pasa** - raisin / изюм
 - **el valor** - value, courage / ценность, смелость
 - **el vaso** - glass (for water/juice) / стакан

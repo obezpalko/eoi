@@ -87,4 +87,4 @@ Incorporadas a [[../../30-Vocabulario/Sustantivos|Sustantivos]], [[../../30-Voca
 ---
 
 **Navegación:**
-[[20261202 Lección dieciocho|⬅️ Lección anterior]] | [[../../index|🏠 Inicio]] | [[#Deberes|📝 Deberes]] | Lección siguiente ➡️
+[[20261202 Lección dieciocho|⬅️ Lección anterior]] | [[../../index|🏠 Inicio]] | [[#Deberes|📝 Deberes]] | [[20261214 Lección veinte|Lección siguiente ➡️]]

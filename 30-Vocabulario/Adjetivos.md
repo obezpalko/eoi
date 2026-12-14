@@ -58,6 +58,7 @@ tags: [vocabulario, adjetivos]
 - **cosmopolita** - cosmopolitan / космополитичный
 - **costero/a** - coastal / прибрежный
 - **cristalino/a** - crystalline, crystal clear / кристально чистый
+- **cuadrado/a** - square / квадратный
 - **curioso/a** - curious / любопытный
 - **débil** - weak / слабый
 - **delgado/a** - slim / стройный
@@ -133,6 +134,7 @@ tags: [vocabulario, adjetivos]
 - **Mañanero/a** - morning person / «жаворонок», утренний
 - **manchego/a** - from La Mancha / манчего
 - **Mandón/a** - bossy / любящий командовать, властный
+- **mediano/a** - medium / средний
 - **mejor** - better / лучший
 - **melancólico/a** - melancholy / меланхоличный
 - **miedoso/a** - fearful / боязливый
@@ -184,6 +186,7 @@ tags: [vocabulario, adjetivos]
 - **Tímido/a** - shy / застенчивый, робкий
 - **tonto/a** - silly, stupid / глупый
 - **tranquilo/a** - calm, quiet / спокойный, тихий
+- **triangular** - triangular / треугольный
 - **triste** - sad / грустный
 - **útil** - useful / полезный
 - **vacío/a** - empty / пустой

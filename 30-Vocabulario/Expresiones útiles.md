@@ -21,6 +21,7 @@ tags: [vocabulario, general]
 - **el otro día** - the other day / на днях
 - **el pelo ondulado** - wavy hair / волнистые волосы
 - **la piel sintética / la polipiel** - faux leather / искусственная кожа
+- **poner el lavavajillas** - to run / load the dishwasher / включить / загрузить посудомойку
 - **quedar con alguien** - to meet up with someone / договориться о встрече
 - **la semana pasada** - last week / на прошлой неделе
 - **¿A qué te dedicas?** - What do you do (for work)? / Чем ты занимаешься?
@@ -67,8 +68,10 @@ tags: [vocabulario, general]
 - **¡Qué va!** - No way! Not at all! / Да ну! Вовсе нет!
 - **quitar el polvo** - to dust / вытирать пыль
 - **retener el vocabulario** - to retain vocabulary / запоминать слова
+- **sirve para…** - it is used for… / служит для…
 - **Soy de...** - I am from... / Я из...
 - **la sudadera con capucha** - hoodie / толстовка с капюшоном
+- **suele ser de…** - it is usually made of… / обычно из…
 - **tener / llevar barba** - to have / wear a beard / иметь / носить бороду
 - **tener encanto** - to have charm / быть очаровательным, с шармом
 - **tengo la palabra en la punta de la lengua** - I have the word on the tip of my tongue / слово вертится на языке

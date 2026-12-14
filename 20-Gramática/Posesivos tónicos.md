@@ -55,3 +55,25 @@ Ver antes: [[Adjetivos posesivos]] (*mi, tu, su…*) y [[👕 Posesivos vs. Art�
 
 > [!WARNING] Error frecuente
 > **Nunca** se combinan las dos formas: no se dice ~~un mi amigo~~ ni ~~mi amigo mío~~.
+
+---
+
+## 🏠 Pronombres posesivos: *el mío, la tuya…* (pág. 57 C)
+
+Con el **artículo** (*el, la, los, las*) el posesivo tónico sustituye a un sustantivo ya mencionado: *¿Es tu terraza? — Sí, es **la mía**.*
+
+| Poseedor | La terraza (fem.) | El piso (masc.) | English | Русский |
+| :--- | :--- | :--- | :--- | :--- |
+| yo | **la mía** | **el mío** | mine | мой / моя |
+| tú | **la tuya** | **el tuyo** | yours | твой / твоя |
+| él / ella / usted | **la suya** | **el suyo** | his / hers / yours (formal) | его / её / ваш |
+| nosotros/as | **la nuestra** | **el nuestro** | ours | наш / наша |
+| vosotros/as | **la vuestra** | **el vuestro** | yours (pl.) | ваш / ваша |
+| ellos / ellas / ustedes | **la suya** | **el suyo** | theirs | их |
+
+- Plural: *las mías, los míos, las tuyas, los tuyos…*
+- Mi piso es pequeño, pero **el tuyo** es enorme. (My flat is small, but yours is huge. / Моя квартира маленькая, а твоя огромная.)
+- Nuestra terraza tiene sol; **la suya** no. (Our terrace gets sun; theirs doesn't. / На нашей террасе солнечно, а на их — нет.)
+
+> ✏️ En tus apuntes la tabla tenía «Mi / Tu / Su…» como cabecera de fila: la forma correcta del pronombre es *el mío / la mía…*, no *mi*.
+

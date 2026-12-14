@@ -1,3 +1,12 @@
+---
+title: "Butaca vs. sillón"
+tags:
+  - español
+  - vocabulario
+  - casa
+---
+Ver también: [[Muebles y decoración]] · [[La Casa]]
+
 # 🪑 Diferencia: BUTACA vs. SILLÓN (A2)
 
 ## 📌 Regla principal
@@ -32,4 +41,3 @@
 ## 💡 Nota práctica (A2)
 - Si no estás seguro del matiz, **sillón** funciona prácticamente siempre en casa.
 - En cines y teatros en español se dice **butaca** (nunca *sillón* para la localidad numerada de una sala de espectáculos).
-- 

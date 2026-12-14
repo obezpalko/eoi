@@ -1,3 +1,12 @@
+---
+title: "Grande vs. gran"
+tags:
+  - español
+  - gramática
+  - adjetivos
+---
+Ver también: [[El Orden de Sustantivos y Adjetivos]] · [[Comparativos]]
+
 # 📐 Contraste: GRANDE vs. GRAN (A2)
 
 ## 📌 Regla de posición y matiz
@@ -44,4 +53,3 @@
 ## 💡 Matiz interesante: «un gran hombre» vs. «un hombre grande»
 - **Un gran hombre:** un hombre admirable, importante o de gran valía (*a great man / великий/замечательный человек*).
 - **Un hombre grande:** un hombre de cuerpo grande o alto/corpulento (*a big/large man / крупный/большой мужчина*).
-- 

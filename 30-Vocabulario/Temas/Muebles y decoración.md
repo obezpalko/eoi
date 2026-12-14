@@ -99,3 +99,58 @@ Plantilla: **Es un mueble** + …
 | acogedor/a | cozy | уютный |
 | tumbarse | to lie down | ложиться, лежать |
 | acostarse | to go to bed | ложиться спать |
+
+## 🏷️ Clasificar y describir objetos (lección 20)
+
+Más sobre sillones: [[Butaca vs. sillón]] · tamaños: [[../../20-Gramática/Grande vs. gran|Grande vs. gran]] · [[Utensilios de cocina]] · [[Herramientas]]
+
+### Es… (categoría)
+
+| Español | English | Русский |
+| :--- | :--- | :--- |
+| un mueble | a piece of furniture | предмет мебели |
+| un electrodoméstico | a household appliance | бытовая техника |
+| un aparato | a device, gadget | прибор, аппарат |
+| una tarea doméstica | a household chore | домашнее дело |
+| una herramienta | a tool | инструмент |
+| un utensilio de cocina | a kitchen utensil | кухонная утварь |
+| un objeto | an object | предмет |
+| una cosa | a thing | вещь |
+| una prenda de ropa de casa | a piece of home clothing | предмет домашней одежды |
+
+### Sirve para… / Es de… (suele ser de…)
+
+| Español | English | Русский |
+| :--- | :--- | :--- |
+| **Sirve para** + infinitivo | It is used for… | Служит для… / Нужен, чтобы… |
+| Es **de** / **suele ser de** + material | It is / is usually made of… | Сделан из… / Обычно из… |
+| metal · plástico · piel · madera · lana · porcelana | metal · plastic · leather · wood · wool · porcelain | металл · пластик · кожа · дерево · шерсть · фарфор |
+
+*Ejemplo:* **Un hervidor de agua** *es un electrodoméstico que sirve para calentar agua; suele ser de plástico o de metal.* (A kettle is an appliance used to heat water; it's usually plastic or metal. / Чайник — это бытовой прибор, который служит для нагревания воды; обычно он пластиковый или металлический.)
+
+### La forma. Es…
+
+| Español | English | Русский |
+| :--- | :--- | :--- |
+| redondo/a | round | круглый |
+| rectangular | rectangular | прямоугольный |
+| cuadrado/a | square | квадратный |
+| triangular | triangular | треугольный |
+| grande · mediano/a · pequeño/a | big · medium · small | большой · средний · маленький |
+
+### Más vocabulario de la casa
+
+| Español | English | Русский |
+| :--- | :--- | :--- |
+| el secador de pelo | hair dryer | фен |
+| el hervidor de agua | kettle | чайник (электрический) |
+| el lavavajillas · **poner el lavavajillas** | dishwasher · to run / load the dishwasher | посудомоечная машина · поставить посудомойку |
+| el microondas | microwave | микроволновка |
+| la butaca | armchair, theatre seat | кресло, театральное кресло |
+| el taburete | stool | табурет |
+| el respaldo | backrest | спинка |
+| la maceta | flowerpot | цветочный горшок |
+| el trastero | storage room | кладовка |
+| el despacho | office, study | кабинет |
+| las contraventanas | shutters | ставни |
+| el maletero | car boot / trunk | багажник |
