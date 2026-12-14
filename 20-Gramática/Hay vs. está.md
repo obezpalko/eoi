@@ -1,3 +1,13 @@
+---
+title: "Hay vs. está / están"
+tags:
+  - español
+  - gramática
+  - hay
+  - estar
+---
+Ver también: [[Hay, Ser y Estar]] · [[Aquí, ahí, allí]] · [[../30-Vocabulario/Adverbios y Preposiciones|Preposiciones de lugar]]
+
 # 📍 Diferencia: HAY vs. ESTÁ / ESTÁN (A2)
 
 ## 📌 Regla principal
@@ -37,10 +47,20 @@
 
 ## ⚠️ Trampa habitual
 
-- **Con artículo indefinido / número / nada** $\rightarrow$ **hay**:
+- **Con artículo indefinido / número / nada** → **hay**:
   - ✅ *En la calle **hay** un perro.*
   - ❌ *En la calle está un perro.*
-- **Con artículo definido / posesivo / nombre propio** $\rightarrow$ **está / están**:
+- **Con artículo definido / posesivo / nombre propio** → **está / están**:
   - ✅ *El perro **está** en el jardín.* / *Carlos **está** en casa.*
   - ❌ *Hay el perro en el jardín.*
-  - 
+
+---
+
+## 🏠 En la casa (lección 19)
+
+| Español | English | Русский |
+| :--- | :--- | :--- |
+| En el salón **hay** un sillón y una mesa. | In the living room there is an armchair and a table. | В гостиной есть кресло и стол. |
+| El sillón **está** al lado de la ventana. | The armchair is next to the window. | Кресло стоит у окна. |
+| ¿**Hay** una cafetera en la cocina? — Sí, **está** encima de la nevera. | Is there a coffee maker in the kitchen? Yes, it's on top of the fridge. | В кухне есть кофеварка? — Да, она стоит на холодильнике. |
+

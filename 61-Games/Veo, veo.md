@@ -1,3 +1,10 @@
+---
+title: "Veo, veo"
+tags:
+  - español
+  - juegos
+  - vocabulario
+---
 # 🎲 Juego: «Veo, veo» (Adivinanzas por letra inicial)
 
 ## 📌 Qué es y cuándo se juega
@@ -31,4 +38,7 @@
 - **¿Es una casa / un coche / una cuchara?** — *Is it a house / a car / a spoon?* / Это дом / машина / ложка?
 - **No, no es eso.** — *No, it's not that.* / Нет, не то.
 - **¡Sí, has acertado! Te toca.** — *Yes, you got it! Your turn.* / Да, угадал(а)! Твой ход.
-- 
+
+---
+
+Usado en clase para repasar el vocabulario de la casa y los muebles: [[../30-Vocabulario/Temas/Muebles y decoración|Muebles y decoración]] · [[../30-Vocabulario/Temas/La Casa|La Casa]] · lección: [[../10-Lecciones/2A2/20261209 Lección diecinueve|Lección 19]].

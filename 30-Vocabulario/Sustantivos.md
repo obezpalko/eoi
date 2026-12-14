@@ -14,6 +14,7 @@ tags: [vocabulario, sustantivos]
 - **la advertencia** - warning / предупреждение
 - **el aeropuerto** - airport / аэропорт
 - **la afonía** - aphonia / афония, потеря голоса
+- **las afueras** - outskirts / окраина
 - **la agencia de viajes** - travel agency / туристическое агентство
 - **la agenda** - agenda, planner / ежедневник, расписание
 - **el aguacate** - avocado / авокадо
@@ -34,6 +35,7 @@ tags: [vocabulario, sustantivos]
 - **el anochecer** - dusk, nightfall / сумерки
 - **la ansiedad** - anxiety / тревога
 - **el antecedente** - antecedent / антецедент
+- **el aparador** - sideboard / буфет, сервант
 - **el aparcamiento** - parking lot / парковка
 - **el apellido** - surname, last name / фамилия
 - **el apio** - celery / сельдерей
@@ -98,6 +100,7 @@ tags: [vocabulario, sustantivos]
 - **el cacahuete** - peanut / арахис
 - **la cacerola** - saucepan / кастрюля
 - **la cadena** - chain / цепь
+- **la cafetera** - coffee maker / кофеварка
 - **la cafetería** - cafeteria / кафетерий
 - **el cajón** - drawer / ящик
 - **el calabacín** - zucchini / кабачок
@@ -158,6 +161,7 @@ tags: [vocabulario, sustantivos]
 - **las comillas** - quotation marks / кавычки
 - **la comilona** - big meal, feast / пиршество
 - **la comisaría** - police station / полицейский участок
+- **la cómoda** - chest of drawers / комод
 - **el concesionario** - car dealership / автосалон
 - **el consejo** - advice / совет
 - **la consonante** - consonant / согласная
@@ -183,6 +187,7 @@ tags: [vocabulario, sustantivos]
 - **el dedo** - finger / палец
 - **el desayuno** - breakfast / завтрак
 - **el despacho** - office, study / кабинет
+- **el despertador** - alarm clock / будильник
 - **el destornillador** - screwdriver / отвёртка
 - **la destreza** - skill, dexterity / мастерство, ловкость
 - **el diamante** - diamond / алмаз
@@ -204,12 +209,14 @@ tags: [vocabulario, sustantivos]
 - **el entusiasmo** - enthusiasm / энтузиазм
 - **el equinoccio** - equinox / равноденствие
 - **el equipaje** - luggage / багаж
+- **el equipo de música** - stereo system / музыкальный центр
 - **el erizo** - hedgehog / еж
 - **la erre** - the letter R (name) / буква «р»
 - **la escoba** - broom / метла
 - **la escuela** - school / школа
 - **el esfuerzo** - effort / усилие
 - **el esparadrapo** - medical tape / лейкопластырь
+- **el espejo** - mirror / зеркало
 - **las espinacas** - spinach / шпинат
 - **la esquina** - corner (street) / угол (улицы)
 - **la estación de tren** - train station / вокзал
@@ -274,6 +281,7 @@ tags: [vocabulario, sustantivos]
 - **el holgazán** - lazy person / бездельник
 - **el hombro** - shoulder / плечо
 - **la hormiga** - ant / муравей
+- **el horno** - oven / духовка
 - **las hortalizas** - vegetables, greens / овощи, зелень
 - **el hospital** - hospital / больница
 - **la hucha** - piggy bank / копилка
@@ -307,9 +315,11 @@ tags: [vocabulario, sustantivos]
 - **el kiwi** - kiwi / киви
 - **el lago** - lake / озеро
 - **la lágrima** - tear / слеза
+- **la lámpara** - lamp / лампа
 - **la lana** - wool / шерсть
 - **el lapicero** - pencil holder / подставка для карандашей
 - **el lavadero** - laundry area (hand wash) / прачечная (ручная стирка)
+- **la lavadora** - washing machine / стиральная машина
 - **la lavandería** - laundry / прачечная
 - **la leche condensada** - condensed milk / сгущенное молоко
 - **la lechuga** - lettuce / салат
@@ -357,6 +367,7 @@ tags: [vocabulario, sustantivos]
 - **el mercadillo** - street market / блошиный рынок, ярмарка
 - **el mercado** - market / рынок
 - **la merluza** - hake / мерлуза
+- **la mesilla de noche** - bedside table / прикроватная тумбочка
 - **el metal** - metal / металл
 - **el miedo** - fear / страх
 - **el miembro** - member / член
@@ -465,6 +476,7 @@ tags: [vocabulario, sustantivos]
 - **la raya del pelo** - hair part / пробор
 - **el rayo** - beam, lightning / луч, молния
 - **la razón** - reason / причина
+- **el recibidor** - hall, entrance / прихожая
 - **el reciclaje** - recycling / переработка
 - **la recomendación** - recommendation / рекомендация
 - **la redundancia** - redundancy / избыточность
@@ -489,6 +501,7 @@ tags: [vocabulario, sustantivos]
 - **la sal** - salt / соль
 - **la salchicha** - sausage / сосиска
 - **el salmorejo** - salmorejo / сальморехо
+- **el salón** - living room / гостиная
 - **la sandía** - watermelon / арбуз
 - **la sed** - thirst / жажда
 - **la seda** - silk / шёлк
@@ -503,6 +516,7 @@ tags: [vocabulario, sustantivos]
 - **la siesta** - siesta, nap / сиеста
 - **el signo de exclamación** - exclamation mark / восклицательный знак
 - **el signo de interrogación** - question mark / вопросительный знак
+- **el sillón** - armchair / кресло
 - **el snorkel** - snorkeling / снорклинг
 - **el solsticio** - solstice / солнцестояние
 - **la sombrilla** - sunshade, beach umbrella / зонтик (от солнца)
@@ -523,9 +537,11 @@ tags: [vocabulario, sustantivos]
 - **la tela** - fabric / ткань
 - **el teléfono** - telephone / телефон
 - **el teléfono fijo** - landline / городской (стационарный) телефон
+- **el televisor** - TV set / телевизор
 - **el tendón** - tendon / сухожилие
 - **el tenedor** - fork / вилка
 - **el terciopelo** - velvet / бархат
+- **la terraza** - terrace / терраса
 - **la tienda de electrodomésticos** - appliance store / магазин бытовой техники
 - **la tienda de música** - music store / музыкальный магазин
 - **la tienda de ropa** - clothing store / магазин одежды

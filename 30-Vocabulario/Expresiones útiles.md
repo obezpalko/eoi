@@ -8,9 +8,11 @@ tags: [vocabulario, general]
 - **la camiseta sin mangas / de tirantes** - sleeveless / strappy top / майка / топ на бретельках
 - **la chaqueta de cuero auténtico** - genuine leather jacket / куртка из натуральной кожи
 - **la chaqueta de piel sintética** - faux-leather jacket / куртка из искусственной кожи
+- **¿De qué es…?** - What is it made of? / Из чего это сделано?
 - **de repente** - suddenly / вдруг
 - **de topos / de lunares / de puntitos** - polka-dotted / в горошек
 - **en los (años) 80** - in the 80s / в 80-е годы
+- **es de madera / metal / plástico** - it is made of wood / metal / plastic / сделан из дерева / металла / пластика
 - **es decir** - that is, i.e. / то есть
 - **¿Es pariente tuyo?** - Is he/she a relative of yours? / Он(а) твой родственник?
 - **estar prometido/a** - to be engaged / быть помолвленным
@@ -18,6 +20,7 @@ tags: [vocabulario, general]
 - **me parece (que)** - it seems to me (that) / мне кажется (что)
 - **el otro día** - the other day / на днях
 - **el pelo ondulado** - wavy hair / волнистые волосы
+- **la piel sintética / la polipiel** - faux leather / искусственная кожа
 - **quedar con alguien** - to meet up with someone / договориться о встрече
 - **la semana pasada** - last week / на прошлой неделе
 - **¿A qué te dedicas?** - What do you do (for work)? / Чем ты занимаешься?

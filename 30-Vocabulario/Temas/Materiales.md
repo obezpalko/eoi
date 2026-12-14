@@ -15,7 +15,7 @@ Este documento describe los materiales de los que están hechos los objetos, la 
 | Imagen | Palabra | Traducción (EN/RU) | Ejemplo de uso | Descripción |
 | :--- | :--- | :--- | :--- | :--- |
 | ![[Materiales/algodon.jpg]] | **Algodón** | Cotton / Хлопок | Una camiseta de algodón. | Fibra natural vegetal, muy cómoda. |
-| ![[Materiales/cuero.jpg]] | **Cuero / Piel** | Leather / Кожа | Una chaqueta de cuero. | Piel de animal tratada. |
+| ![[Materiales/cuero.jpg]] | **Cuero / Piel** | Leather / Кожа | Una chaqueta de cuero. | Piel de animal tratada (ver [[Piel vs. cuero]]). |
 | ![[Materiales/denim.jpg]] | **Denim / Vaquero** | Denim / Джинса | Unos pantalones vaqueros. | Tela resistente para jeans. |
 | ![[Materiales/encaje.jpg]] | **Encaje** | Lace / Кружево | Un vestido de encaje. | Tejido ornamental con huecos. |
 | ![[Materiales/lana.jpg]] | **Lana** | Wool / Шерсть | Un jersey de lana. | Pelo de oveja, abriga mucho. |

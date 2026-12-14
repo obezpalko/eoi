@@ -129,4 +129,4 @@ Incorporadas a [[../../30-Vocabulario/Sustantivos|Sustantivos]], [[../../30-Voca
 ---
 
 **Navegación:**
-[[20261130 Lección diecisiete|⬅️ Lección anterior]] | [[../../index|🏠 Inicio]] | [[#Deberes|📝 Deberes]] | Lección siguiente ➡️
+[[20261130 Lección diecisiete|⬅️ Lección anterior]] | [[../../index|🏠 Inicio]] | [[#Deberes|📝 Deberes]] | [[20261209 Lección diecinueve|Lección siguiente ➡️]]

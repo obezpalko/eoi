@@ -8,6 +8,7 @@ tags: [vocabulario, verbos]
 - **aconsejar** - to advise / советовать
 - **acordarse (de)** - to remember / вспоминать, помнить
 - **[[Verbos/acostarse|acostarse]]** - to go to bed / ложиться спать
+- **acostarse** - to go to bed / ложиться спать
 - **actuar** - to act / играть (роль), действовать
 - **adelgazar** - to lose weight, slim down / худеть
 - **adivinar** - to guess / угадывать
