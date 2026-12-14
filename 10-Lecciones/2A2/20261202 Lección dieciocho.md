@@ -28,7 +28,6 @@ tags:
 | ¿**En qué** te pareces a…? | In what way do you look like…? | Чем ты похож(а) на…? |
 | ¿**En qué** se parecen? | In what way do they look alike? | Чем они похожи? |
 
-> ✏️ *Corrección:* «¿Qué te pareces …?» → «¿**A quién** te pareces?» (*parecerse* se construye con **a** + persona; *a quién* lleva tilde).
 
 ### Pág. 49: ¿en qué se parecen?
 
@@ -42,7 +41,6 @@ Famosos de la actividad (comparar parecidos entre ellos):
 - Mariah Carey
 - Kevin Bacon
 
-> ✏️ *Correcciones:* «Novac Djokovic» → «Novak Djokovic»; «Carla Bruno» → «Carla Bruni» (probable; comprueba en el libro).
 
 ### «Se parecen en…»
 
